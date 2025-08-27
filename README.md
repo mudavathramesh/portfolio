@@ -1,0 +1,27 @@
+💼 Rakesh Karre's Portfolio
+Welcome to my personal portfolio! This project highlights my skills, projects, and experience as a software developer.
+
+📌 About Me
+Hi, I'm Rakesh Karre— a passionate Python Full Stack Developer from Medak, currently based in Hyderabad. I specialize in web development with a strong focus on backend technologies like Django and Python.
+
+🚀 Tech Stack
+🌐 Frontend: HTML, CSS, JavaScript
+
+🔧 Backend: Python, Django, Flask
+
+🗃️ Database: SQLite, PostgreSQL
+
+💻 Tools: Git, GitHub, VS Code
+➡️ Live Site: https://portifolio-9km1.onrender.com/
+
+
+
+
+📞 Contact
+📧 Email: rakeshkarree@gmail.com
+
+📍 Location: Hyderabad, Telangana
+
+🔗 LinkedIn: https://www.linkedin.com/in/rakeshkarre/
+
+Feel free to get in touch if you have any questions or would like to collaborate!
